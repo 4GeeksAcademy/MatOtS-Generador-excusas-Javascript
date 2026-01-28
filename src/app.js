@@ -40,7 +40,7 @@ window.onload = function () {
   let when = ['before the class', 'when I was sleeping', 'while I was exercising', 'during my lunch', 'while I was praying'];
 
 
-  function randomizer(arr) {
+  function getRandomExcuse(arr) {
     let excuse = ""
     for (let i = 0; i < arr.length; i++) {
       excuse += arr[i][Math.floor(Math.random() * arr[i].length)] + " ";
@@ -50,7 +50,7 @@ window.onload = function () {
   }
   const words = [who, action, what, when]
 
-  document.getElementById("excuse").innerHTML = `${randomizer(words)}`
+  document.getElementById("excuse").innerHTML = `${getRandomExcuse(words)}`
 
 
 
